@@ -1,3 +1,7 @@
+# UPDATE (Oct. 28th, 2024)
+reduceOS' kernel sucks, so I'm rewriting it here: [Hexahedron](https://github.com/sasdallas/Hexahedron)
+This page likely WON'T be updated when I finish (because I'll forget). A branch of the old reduceOS kernel, its bugs, and what needs to be fix will be available when completed, however.
+
 # Kernel Design
 This page discusses reduceOS' kernel design, how it's structured, what parts are ~~stolen~~ good, what parts need to be fixed, etc.
 
